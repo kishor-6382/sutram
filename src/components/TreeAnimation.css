@@ -1,0 +1,70 @@
+.splash-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--color-bg-deep);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    pointer-events: none;
+}
+
+.splash-container.fade-in {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.splash-container.fade-out {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.splash-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    animation: floatUp 2s ease-out forwards;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(15px);
+    }
+
+    to {
+        transform: translateY(-15px);
+    }
+}
+
+.cinematic-camera {
+    color: var(--color-gold-accent);
+    filter: drop-shadow(0 5px 15px rgba(180, 134, 11, 0.4));
+}
+
+.splash-title {
+    font-family: var(--font-serif);
+    font-size: 3.5rem;
+    color: var(--color-gold-accent);
+    letter-spacing: 0.3em;
+    margin-left: 0.3em;
+    /* visually center letter spacing */
+    text-shadow: 0 0 30px rgba(180, 134, 11, 0.4);
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .cinematic-camera {
+        width: 160px;
+        height: 160px;
+    }
+
+    .splash-title {
+        font-size: 5rem;
+    }
+}
