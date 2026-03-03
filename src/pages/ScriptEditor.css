@@ -417,3 +417,35 @@
 .script-selector:hover {
     border-color: var(--color-gold-accent);
 }
+
+@media (max-width: 1024px) {
+    .editor-workspace {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .editor-controls {
+        width: 100%;
+        gap: 1rem;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .action-group,
+    .export-group {
+        flex-direction: row;
+        flex-wrap: wrap;
+        flex: 1;
+        gap: 0.5rem;
+    }
+
+    .script-page {
+        padding: 1rem;
+        height: auto;
+        min-height: 800px;
+    }
+
+    .script-viewport {
+        padding: 1rem;
+    }
+}

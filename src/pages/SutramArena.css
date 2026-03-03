@@ -399,3 +399,23 @@
         transform: rotate(360deg);
     }
 }
+
+@media (max-width: 1024px) {
+    .arena-playing {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .arena-sidebar {
+        width: 100%;
+        padding: 1rem 0;
+    }
+
+    .timer-select-group {
+        flex-direction: column;
+    }
+
+    .ratings-grid {
+        grid-template-columns: 1fr;
+    }
+}

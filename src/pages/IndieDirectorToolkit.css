@@ -171,3 +171,10 @@
     color: var(--color-text-secondary);
     line-height: 1.6;
 }
+
+@media (max-width: 640px) {
+    .toolkit-tip {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}

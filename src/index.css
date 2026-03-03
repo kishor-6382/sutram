@@ -80,6 +80,8 @@ select {
   border-radius: 4px;
   outline: none;
   transition: all var(--transition-normal);
+  width: 100%;
+  max-width: 100%;
 }
 
 input:focus,
